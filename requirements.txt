@@ -1,0 +1,5 @@
+PyVISA>=1.14
+PyVISA-py>=0.7
+numpy>=2.0
+matplotlib>=3.9
+PyQt5>=5.15
